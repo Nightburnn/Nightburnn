@@ -1,46 +1,46 @@
-<p align="center"><a href="https://nightburn.site"><img src="assets/nightburn-editorial.svg" alt="Nightburn — Built with intention. Web. Apps. Automation." width="100%" /></a></p>
+<p align="center">
+  <a href="https://nightburn.site"><img src="assets/front-page.gif" width="100%" alt="The Nightburn Press. Ashley John, full-stack engineer. Make it feel, make it work, make it flow." /></a>
+</p>
 
-<sub>01 / THE ENGINEER</sub>
+## A little ink on the page.
 
-## Hi, I'm Ashley.
+I'm Ashley. I build the things you see on a screen and the systems you don't. From scroll animations and web applications to backend APIs, payment integrations and business automation.
 
-I'm a full-stack software engineer working across design, technology and business. I build digital products, engineer thoughtful user experiences and connect systems that make businesses work better.
+I like building things that make people go, **“Wait, how did you do that?”**
 
-**Open to work and collaborations.**
+Currently exploring .NET, building with React and Python, and open to engineering roles and interesting collaborations.
+
+[Portfolio ↗](https://nightburn.site) &nbsp; / &nbsp; [LinkedIn ↗](https://linkedin.com/in/ashley-john) &nbsp; / &nbsp; [CodePen ↗](https://codepen.io/nightburnn)
 
 ---
 
-<sub>02 / WHAT I DO</sub>
+<img src="assets/engineering-figure.gif" width="100%" alt="Anatomy of a digital product: interface, engine, and connections." />
 
-| Frontend engineering | Backend systems |
+| The craft | The infrastructure |
 | :--- | :--- |
-| Responsive interfaces, experiences and motion. | APIs, data and application logic. |
-| **Automation** | **Digital growth** |
-| Connected business workflows. | SEO, performance and integrations. |
+| TypeScript, React, Next.js, GSAP, Tailwind CSS | Python, FastAPI, Node.js, Express |
+| Accessible interfaces, motion, performance | APIs, authentication, databases, webhooks |
 
----
+## From the archive
 
-<sub>03 / MY TOOLKIT</sub>
+*A few public projects and experiments from my GitHub.*
 
-| Discipline | Technologies |
+| No. | File |
 | :--- | :--- |
-| Frontend | React, Next.js, TypeScript, Tailwind CSS, GSAP |
-| Backend | Python, FastAPI, Node.js, Express |
-| Data | MongoDB, Firebase, Supabase |
-| Infrastructure | Git, Docker, Vercel, Google Cloud |
+| 01 | [Glosse ↗](https://github.com/Nightburnn/Glosse) |
+| 02 | [Rive animations ↗](https://github.com/Nightburnn/Rive-animations) |
+| 03 | [BudgetBuddy ↗](https://github.com/Nightburnn/BudgetBuddyFe) |
+| 04 | [Blurforce ↗](https://github.com/Nightburnn/blurforce-landing) |
+
+For my broader professional work, visit [nightburn.site](https://nightburn.site).
 
 ---
 
-<sub>04 / BEYOND THE CODE</sub>
+<details>
+<summary><b>Appendix A — GitHub activity</b></summary>
 
-### Good engineering should feel effortless to the people using it.
+GitHub maintains my live contribution history on my [profile](https://github.com/Nightburnn).
 
-I believe in building things that work well, feel considered and solve actual problems. Explore my [selected work and journal](https://nightburn.site).
+</details>
 
----
-
-<sub>05 / LET'S BUILD SOMETHING</sub>
-
-[Portfolio ↗](https://nightburn.site) · [LinkedIn ↗](https://linkedin.com/in/ashley-john) · [CodePen ↗](https://codepen.io/nightburnn)
-
-<p align="center"><sub>NIGHTBURN. — BUILT WITH INTENTION.</sub></p>
+<p align="center"><i>Always a work in progress.</i><br/><sub>THE NIGHTBURN PRESS · END OF VOL. 01</sub></p>
