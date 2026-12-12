@@ -21,18 +21,8 @@ Currently exploring .NET, building with React and Python, and open to engineerin
 | TypeScript, React, Next.js, GSAP, Tailwind CSS | Python, FastAPI, Node.js, Express |
 | Accessible interfaces, motion, performance | APIs, authentication, databases, webhooks |
 
-## From the archive
 
-*A few public projects and experiments from my GitHub.*
-
-| No. | File |
-| :--- | :--- |
-| 01 | [Glosse ↗](https://github.com/Nightburnn/Glosse) |
-| 02 | [Rive animations ↗](https://github.com/Nightburnn/Rive-animations) |
-| 03 | [BudgetBuddy ↗](https://github.com/Nightburnn/BudgetBuddyFe) |
-| 04 | [Blurforce ↗](https://github.com/Nightburnn/blurforce-landing) |
-
-For my broader professional work, visit [nightburn.site](https://nightburn.site).
+For my professional work, visit [nightburn.site](https://nightburn.site).
 
 ---
 
